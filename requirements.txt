@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+playwright
+anthropic
+pydantic
+python-dotenv
+sse-starlette
+pandas
+litellm
+openai
