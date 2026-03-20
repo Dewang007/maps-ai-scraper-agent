@@ -2,7 +2,7 @@
 
 An intelligent, AI-powered Google Maps scraper that transforms natural language prompts into structured data. Just tell the agent what you're looking for (e.g., *"Best cafes in Paris with reviews"*), and let it handle the planning, searching, and extraction.
 
-![Project Preview](https://via.placeholder.com/800x400?text=Google+Maps+Scraper+Interface)
+![Project Preview](image/preview_maps_ss.png)
 
 ## ✨ Key Features
 
@@ -72,7 +72,7 @@ An intelligent, AI-powered Google Maps scraper that transforms natural language 
    AI_MODEL=llama-3.3-70b-versatile
    ```
 
-5. Run the server:
+1. Run the server:
 
    ```bash
    python main.py
