@@ -59,18 +59,14 @@ An intelligent, AI-powered Google Maps scraper that transforms natural language 
    playwright install chromium
    ```
 
-4. Create a `.env` file in the root:
-<!--  -->
-   ```env
-   # API Keys
-   GROQ_API_KEY=your_groq_api_key_here
-   ANTHROPIC_API_KEY=your_anthropic_api_key_here 
-   OPENAI_API_KEY=your_openai_api_key_here
-   
-   # AI Configuration
-   AI_PROVIDER=groq
-   AI_MODEL=llama-3.3-70b-versatile
+4. Create a `.env` file from the example:
+
+   ```bash
+   cp .env.example .env  # On Windows: copy .env.example .env
    ```
+
+   Then, open `.env` and add your API keys.
+
 
 1. Run the server:
 
